@@ -11,7 +11,7 @@
     </td>
     <td valign="top">
       <a href="https://cnanaj-wq.github.io/veloriax-assurance-labs/video.html"><b>S/P à 70,6 % pour une cible de 68 % : que lancer lundi ?</b></a><br><br>
-      Cédric NANA · Consultant Data Analytics<br>
+      Cédric NANA — Expert BI & Data | Analytics & AI Automation<br>
       ▷ 0:40 · vidéo sans voix off<br><br>
       Qlik Sense mesure, trois modèles Python anticipent, un copilote tracé répond : le projet en 40 secondes.
     </td>
@@ -346,4 +346,4 @@ les noms de régions servent uniquement à rendre la démonstration lisible.
 
 ---
 
-Cédric NANA · Consultant Data Analytics · Qlik Sense, Python, MCP, IA générative locale
+Cédric NANA — Expert BI & Data | Analytics & AI Automation · Qlik Sense, Python, MCP, IA générative locale

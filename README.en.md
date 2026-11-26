@@ -11,7 +11,7 @@
     </td>
     <td valign="top">
       <a href="https://cnanaj-wq.github.io/veloriax-assurance-labs/video.html"><b>Loss ratio at 70.6% against a 68% target: what do we launch on Monday?</b></a><br><br>
-      Cédric NANA · Data Analytics Consultant<br>
+      Cédric NANA — Expert BI & Data | Analytics & AI Automation<br>
       ▷ 0:40 · no voice-over, on-screen text in French<br><br>
       Qlik Sense measures, three Python models anticipate, a traceable copilot answers: the project in 40 seconds.
     </td>
@@ -345,4 +345,4 @@ region names are only used to make the demonstration readable.
 
 ---
 
-Cédric NANA · Data Analytics Consultant · Qlik Sense, Python, MCP, local generative AI
+Cédric NANA — Expert BI & Data | Analytics & AI Automation · Qlik Sense, Python, MCP, local generative AI
